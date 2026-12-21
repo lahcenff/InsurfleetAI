@@ -1,0 +1,27 @@
+# InsurFleet AI
+
+> Automatisation sur mesure par agents IA pour les gestionnaires de flotte automobile et les courtiers en assurance, en France.
+
+InsurFleet AI connecte les outils déjà utilisés par l'entreprise (CRM, ERP, logiciel de flotte) et y déploie des agents IA.
+
+## Gestion de flotte automobile
+- Maintenance préventive : alertes et création de tickets d'intervention
+- Sinistres : ouverture des déclarations, collecte des pièces, suivi, relances
+- Reporting : rapports quotidiens et indicateurs par véhicule
+- Conformité : suivi des contrôles techniques, assurances et permis
+
+## Courtage en assurance
+- Qualification des prospects
+- Génération de devis
+- Relances et suivi client
+- Pilotage de la production
+
+## Conditions
+- Tarif : abonnement mensuel selon le volume d'automatisations et le nombre d'agents, plus des frais d'intégration fixes
+- Premier rendez-vous : audit gratuit de 30 minutes
+
+## Pages
+- [Accueil](https://www.insurfleetai.com/)
+- [Gestion des sinistres de flotte](https://www.insurfleetai.com/gestion-sinistres-flotte-automobile/)
+- [Questions fréquentes](https://www.insurfleetai.com/#faq)
+- [Contact](https://www.insurfleetai.com/#contact)
