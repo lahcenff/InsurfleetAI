@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Robots des moteurs de réponse IA, autorisés explicitement
+User-agent: OAI-SearchBot
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://www.insurfleetai.com/sitemap.xml
